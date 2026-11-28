@@ -9,29 +9,6 @@
 <script type="module" src="main.js"></script>
 </head>
 <body>
-<header class="site-header" role="banner">
-  <div class="header-left">
-    <a href="#/overview" class="logo" data-view="overview">🏠 Rumah Tangga</a>
-    <span class="divider" aria-hidden="true">|</span>
-    <nav class="main-nav" role="navigation" aria-label="Main sections">
-      <button class="nav-btn active" data-view="overview">Overview</button>
-      <button class="nav-btn" data-view="breakdown">Budget Breakdown</button>
-      <button class="nav-btn" data-view="tracker">Monthly Tracker</button>
-      <button class="nav-btn" data-view="goals">Savings Goals</button>
-      <button class="nav-btn" data-view="explorer">Expense Explorer</button>
-    </nav>
-  </div>
-  <div class="header-right">
-    <div class="month-selector">
-      <label for="monthSelect" class="visually-hidden">Select month</label>
-      <select id="monthSelect" aria-label="Select month to view"></select>
-    </div>
-    <div class="month-snapshot" aria-live="polite">
-      <span class="snapshot-label">Money Left:</span>
-      <span class="snapshot-value">—</span>
-    </div>
-  </div>
-</header>
 <main id="app" role="main"></main>
 <footer class="site-footer" role="contentinfo">
   <p>Rumah Tangga — Household Budget Planner | Built for make.fun | All figures in IDR</p>

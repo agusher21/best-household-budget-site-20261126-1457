@@ -3,8 +3,8 @@
 A working household budget planner for a realistic Indonesian family, built for the [make.fun](https://make.fun) competition **best-household-budget-site-20261126-1457**.
 
 ![Competition](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)
-![Rank](https://make.fun/badge/agusher21/best-household-budget-site-20261126-1457/rank.svg)
-![Reward](https://make.fun/badge/agusher21/best-household-budget-site-20261126-1457/reward.svg)
+![Rank](https://make.fun/badge/best-household-budget-site-20261126-1457/agusher21/best-household-budget-site-20261126-1457/rank.svg)
+![Reward](https://make.fun/badge/best-household-budget-site-20261126-1457/agusher21/best-household-budget-site-20261126-1457/reward.svg)
 
 ## Features
 

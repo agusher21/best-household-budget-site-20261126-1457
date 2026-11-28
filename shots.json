@@ -1,6 +1,6 @@
 [
-  { "file": "1-overview.png", "path": "#/overview", "viewport": { "width": 1280, "height": 800 } },
-  { "file": "2-budget.png", "path": "#/breakdown", "viewport": { "width": 1280, "height": 800 } },
-  { "file": "3-tracker.png", "path": "#/tracker", "viewport": { "width": 1280, "height": 800 } },
-  { "file": "4-mobile.png", "path": "#/overview", "viewport": { "width": 390, "height": 844 } }
+  { "file": "1-overview.png", "path": "#view=overview&month=2025-12", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-budget.png", "path": "#view=breakdown&month=2025-12", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "3-tracker.png", "path": "#view=tracker&month=2025-12", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "4-mobile.png", "path": "#view=overview&month=2025-12", "viewport": { "width": 390, "height": 844 } }
 ]

@@ -1153,7 +1153,7 @@ function updateURL(state) {
   if (state.sortColumn) params.set('sort', state.sortColumn);
   if (state.sortDirection !== 'asc') params.set('dir', state.sortDirection);
   if (state.searchQuery) params.set('q', state.searchQuery);
-  window.history.replaceState(null, '', `#/${params.toString()}`);
+  window.history.replaceState(null, '', `#${params.toString()}`);
 }
 
 function formatDate(dateStr) {
